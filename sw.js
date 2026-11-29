@@ -1,4 +1,4 @@
-const CACHE = 'noor-web-v10-reading-calendar';
+const CACHE = 'noor-web-v10-reading-calendar-android11';
 const UI = [
   "./",
   "./styles.css",

@@ -158,7 +158,7 @@ $('install-help').addEventListener('click',e=>{if(e.target===$('install-help'))c
 if(location.protocol.startsWith('http'))fetch(new URL('download-config.json',location.href),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(config=>{
   const url=String(config.androidApkUrl||'').trim();
   if(url&&/^https:\/\//i.test(url)){
-   const a=$('apk-download');a.href=url;const hero=$('hero-apk');if(hero)hero.href=url;a.classList.remove('disabled');a.removeAttribute('aria-disabled');a.textContent='Ladda ner NOOR 10.0.0 för Android (APK)';
+   const a=$('apk-download');a.href=url;const hero=$('hero-apk');if(hero)hero.href=url;a.classList.remove('disabled');a.removeAttribute('aria-disabled');a.textContent='Ladda ner NOOR 11.0.1 för Android (APK)';
    $('apk-status').textContent='Android kan visa en säkerhetsvarning vid installation utanför Google Play. Ladda bara ner om du litar på utgivaren.';
   }
 }).catch(()=>{});
